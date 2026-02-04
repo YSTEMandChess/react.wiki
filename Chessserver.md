@@ -15,3 +15,6 @@ Most of the important code for this component is contained within the index.js f
 Environment
 
 All environment variables should be stored in a .env file in the root of the chessClient component.
+
+Activities
+Logic for handling activities are done through the function found in `/src/api/completeActivity.js`. This is primarily used in [EventHandlers.js](https://github.com/YSTEMandChess/react/blob/main/chessServer/src/managers/EventHandlers.js) to check for activity completion for each move. Logic to determine if a move warrants checking is done locally in [GameManager.js](https://github.com/YSTEMandChess/react/blob/main/chessServer/src/managers/GameManager.js).
